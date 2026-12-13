@@ -1,0 +1,52 @@
+/* navigation bar  */
+
+#navbar{
+    display: flex;
+    align-items: center;
+    height: 100%;
+    width: 100%;
+
+}
+
+#navbar::before{
+    content: "";
+    background-color: black;
+    position: absolute;
+    height: 100%;
+    width: 100%;
+    z-index: 0;
+    opacity: 0.3;
+
+}
+
+
+
+
+/* Home Section  */
+
+
+
+
+
+
+/* Utility Classes  */
+
+
+
+
+
+/* services section */
+
+
+
+
+
+
+
+/* Contact Section */
+
+
+
+
+
+
